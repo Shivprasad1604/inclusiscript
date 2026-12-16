@@ -1,0 +1,10 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pydantic>=2.6
+pypdf>=4.0
+rapidocr_onnxruntime>=1.3   # OCR for scanned PDFs and photos of pages
+Pillow>=10.0
+anthropic>=0.80
+pytest>=8.0
+httpx>=0.27

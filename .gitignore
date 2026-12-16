@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+
+# personal Loom speaking notes, kept local
+docs/VIDEO_SCRIPT*.md
+
+# CI workflow: push after running gh auth refresh -s workflow
+.github/
